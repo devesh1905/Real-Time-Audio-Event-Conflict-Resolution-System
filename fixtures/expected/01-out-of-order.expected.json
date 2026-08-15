@@ -1,0 +1,70 @@
+{
+  "session_id": "sess_ooo_01",
+  "events": [
+    {
+      "session_id": "sess_ooo_01",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:00.000Z",
+      "event_type": "audio_stimulus",
+      "data": {
+        "frequency_hz": 1000,
+        "ear": "RIGHT",
+        "level_db": 30
+      },
+      "source": "AUDIOMETER_01",
+      "eventId": "ecc1d3cc53c7a0825d003dfaba161c5a486dee685a43e18747b1ef5e684a3b33",
+      "timestampMs": 1786788000000,
+      "receivedAtMs": 1786788000200
+    },
+    {
+      "session_id": "sess_ooo_01",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:02.000Z",
+      "event_type": "patient_response",
+      "data": {
+        "response_detected": true,
+        "latency_ms": 350
+      },
+      "source": "AUDIOMETER_01",
+      "eventId": "93ea9b85de919296413e168ba2a85c469b537f5ab421e0322c6981c9404f6a55",
+      "timestampMs": 1786788002000,
+      "receivedAtMs": 1786788000100
+    }
+  ],
+  "resolved_conflicts": [
+    {
+      "conflictId": "72273b7116de1409e6db02b9fd6aeedd",
+      "type": "OUT_OF_ORDER",
+      "sessionId": "sess_ooo_01",
+      "involvedEventIds": [
+        "ecc1d3cc53c7a0825d003dfaba161c5a486dee685a43e18747b1ef5e684a3b33",
+        "93ea9b85de919296413e168ba2a85c469b537f5ab421e0322c6981c9404f6a55"
+      ],
+      "detectedAtMs": 1786788000200,
+      "description": "Late-arriving event 'ecc1d3cc53c7a0825d003dfaba161c5a486dee685a43e18747b1ef5e684a3b33' (audio_stimulus at 2026-08-15T10:00:00.000Z) arrived after watermark event '93ea9b85de919296413e168ba2a85c469b537f5ab421e0322c6981c9404f6a55' (patient_response at 2026-08-15T10:00:02.000Z)",
+      "resolutionRuleApplied": "RULE-OOO-001",
+      "resolutionOutcome": "ACCEPTED_LATE_ARRIVING_EVENT",
+      "winningEventId": "ecc1d3cc53c7a0825d003dfaba161c5a486dee685a43e18747b1ef5e684a3b33"
+    }
+  ],
+  "final_decision": "No conclusive diagnostic recorded",
+  "audit_timestamp": "PLACEHOLDER",
+  "explainability_extensions": {
+    "engine_version": "2.0.0",
+    "total_events_received": 2,
+    "total_events_normalized": 2,
+    "total_conflicts_detected": 1,
+    "rejected_events": [],
+    "session_start_ms": 1786788000000,
+    "session_end_ms": 1786788002000,
+    "processing_duration_ms": 2000,
+    "summary_of_resolutions": [
+      {
+        "conflict_id": "72273b7116de1409e6db02b9fd6aeedd",
+        "conflict_type": "OUT_OF_ORDER",
+        "rule_applied": "RULE-OOO-001",
+        "outcome_summary": "ACCEPTED_LATE_ARRIVING_EVENT"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "session_id": "sess_malformed_05",
+    "test_type": "OAE",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "click_rate_hz": 50,
+      "ear": "LEFT"
+    },
+    "source": "OAE_PROBE_01"
+  },
+  {
+    "session_id": "sess_malformed_05",
+    "test_type": "OAE",
+    "event_type": "patient_response",
+    "data": {
+      "artifact_rejection": false
+    },
+    "source": "OAE_PROBE_01"
+  },
+  {
+    "test_type": "OAE",
+    "timestamp": "2026-08-15T10:00:01.000Z",
+    "event_type": "patient_response",
+    "data": {
+      "response_detected": true
+    },
+    "source": "OAE_PROBE_01"
+  },
+  {
+    "session_id": "sess_malformed_05",
+    "test_type": "INVALID_TEST_TYPE_XYZ",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "emission_detected": true
+    },
+    "source": "OAE_AI_ENGINE"
+  },
+  {
+    "session_id": "sess_malformed_05",
+    "test_type": "OAE",
+    "timestamp": "2026-08-15T10:00:03.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "epoch_id": "OAE-4000-L",
+      "classification": "OAE_PASS",
+      "confidence": 0.99,
+      "model_version": "2.1.0"
+    },
+    "source": "OAE_AI_ENGINE"
+  }
+]

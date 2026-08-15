@@ -1,0 +1,27 @@
+[
+  {
+    "session_id": "sess_ooo_01",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "patient_response",
+    "data": {
+      "response_detected": true,
+      "latency_ms": 350
+    },
+    "source": "AUDIOMETER_01",
+    "receivedAtMs": 1786788000100
+  },
+  {
+    "session_id": "sess_ooo_01",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "frequency_hz": 1000,
+      "ear": "RIGHT",
+      "level_db": 30
+    },
+    "source": "AUDIOMETER_01",
+    "receivedAtMs": 1786788000200
+  }
+]

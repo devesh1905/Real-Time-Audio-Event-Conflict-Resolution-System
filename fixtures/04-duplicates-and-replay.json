@@ -1,0 +1,76 @@
+[
+  {
+    "session_id": "sess_dup_04",
+    "test_type": "SpeechInNoise",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "snr_db": 5,
+      "list_id": "LIST_A"
+    },
+    "source": "SPEECH_STATION_01",
+    "receivedAtMs": 1786788030000
+  },
+  {
+    "session_id": "sess_dup_04",
+    "test_type": "SpeechInNoise",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "snr_db": 5,
+      "list_id": "LIST_A"
+    },
+    "source": "SPEECH_STATION_01",
+    "receivedAtMs": 1786788030010
+  },
+  {
+    "session_id": "sess_dup_04",
+    "test_type": "SpeechInNoise",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "patient_response",
+    "data": {
+      "words_correct": 4,
+      "words_total": 5
+    },
+    "source": "SPEECH_STATION_01",
+    "receivedAtMs": 1786788030050
+  },
+  {
+    "session_id": "sess_dup_04",
+    "test_type": "SpeechInNoise",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "snr_db": 5,
+      "list_id": "LIST_A"
+    },
+    "source": "SPEECH_STATION_01",
+    "receivedAtMs": 1786788030060
+  },
+  {
+    "session_id": "sess_dup_04",
+    "test_type": "SpeechInNoise",
+    "timestamp": "2026-08-15T10:00:03.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "epoch_id": "SP-SNR-5",
+      "classification": "NORMAL_SPEECH_RECOGNITION",
+      "confidence": 0.98,
+      "model_version": "2.1.0"
+    },
+    "source": "AI_SPEECH_PRIMARY",
+    "receivedAtMs": 1786788030100
+  },
+  {
+    "session_id": "sess_dup_04",
+    "test_type": "SpeechInNoise",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "patient_response",
+    "data": {
+      "words_correct": 4,
+      "words_total": 5
+    },
+    "source": "SPEECH_STATION_01",
+    "receivedAtMs": 1786788030120
+  }
+]

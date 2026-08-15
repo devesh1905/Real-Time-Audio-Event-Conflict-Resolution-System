@@ -1,0 +1,49 @@
+{
+  "session_id": "sess_malformed_05",
+  "events": [
+    {
+      "session_id": "sess_malformed_05",
+      "test_type": "OAE",
+      "timestamp": "2026-08-15T10:00:00.000Z",
+      "event_type": "audio_stimulus",
+      "data": {
+        "click_rate_hz": 50,
+        "ear": "LEFT"
+      },
+      "source": "OAE_PROBE_01",
+      "eventId": "ffab2163679da3592fbd7220432954d0b02b9a60417de63ff6817ca3eb81fd62",
+      "timestampMs": 1786788000000,
+      "receivedAtMs": 1786790000000
+    },
+    {
+      "session_id": "sess_malformed_05",
+      "test_type": "OAE",
+      "timestamp": "2026-08-15T10:00:03.000Z",
+      "event_type": "ai_diagnostic",
+      "data": {
+        "epoch_id": "OAE-4000-L",
+        "classification": "OAE_PASS",
+        "confidence": 0.99,
+        "model_version": "2.1.0"
+      },
+      "source": "OAE_AI_ENGINE",
+      "eventId": "42fc1f4c8b15688dec6e95e86cdc4fd1c1e7cfff4443ba0d84c02d529acea810",
+      "timestampMs": 1786788003000,
+      "receivedAtMs": 1786790000000
+    }
+  ],
+  "resolved_conflicts": [],
+  "final_decision": "OAE - Epoch OAE-4000-L: OAE_PASS (Confidence: 99.0%) [Model 2.1.0]",
+  "audit_timestamp": "PLACEHOLDER",
+  "explainability_extensions": {
+    "engine_version": "2.0.0",
+    "total_events_received": 2,
+    "total_events_normalized": 2,
+    "total_conflicts_detected": 0,
+    "rejected_events": [],
+    "session_start_ms": 1786788000000,
+    "session_end_ms": 1786788003000,
+    "processing_duration_ms": 3000,
+    "summary_of_resolutions": []
+  }
+}

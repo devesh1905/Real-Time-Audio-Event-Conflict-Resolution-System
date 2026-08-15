@@ -1,0 +1,72 @@
+[
+  {
+    "session_id": "session_main",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "frequency_hz": 1000,
+      "ear": "RIGHT",
+      "level_db": 30
+    },
+    "source": "CLINIC_BOOTH_01",
+    "receivedAtMs": 1786788000100
+  },
+  {
+    "session_id": "session_main",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:03.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "epoch_id": "EP-1000-R-30",
+      "ear": "RIGHT",
+      "frequency_hz": 1000,
+      "classification": "NORMAL_HEARING",
+      "confidence": 0.97,
+      "model_version": "2.1.0"
+    },
+    "source": "AI_PRIMARY_ENGINE",
+    "receivedAtMs": 1786788000200
+  },
+  {
+    "session_id": "session_main",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:03.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "epoch_id": "EP-1000-R-30",
+      "ear": "RIGHT",
+      "frequency_hz": 1000,
+      "classification": "MILD_CONDUCTIVE_LOSS",
+      "confidence": 0.68,
+      "model_version": "2.0.0"
+    },
+    "source": "AI_FALLBACK_ENGINE",
+    "receivedAtMs": 1786788000210
+  },
+  {
+    "session_id": "session_main",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:01.500Z",
+    "event_type": "patient_response",
+    "data": {
+      "response_detected": true,
+      "latency_ms": 290
+    },
+    "source": "CLINIC_BOOTH_01",
+    "receivedAtMs": 1786788000300
+  },
+  {
+    "session_id": "session_concurrent",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "frequency_hz": 1000,
+      "ear": "RIGHT",
+      "level_db": 30
+    },
+    "source": "CLINIC_BOOTH_01",
+    "receivedAtMs": 1786788000400
+  }
+]

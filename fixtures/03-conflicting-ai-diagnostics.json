@@ -1,0 +1,60 @@
+[
+  {
+    "session_id": "sess_ai_conflict",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "frequency_hz": 2000,
+      "ear": "RIGHT",
+      "level_db": 35
+    },
+    "source": "AUDIOMETER_01",
+    "receivedAtMs": 1786788020000
+  },
+  {
+    "session_id": "sess_ai_conflict",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:01.000Z",
+    "event_type": "patient_response",
+    "data": {
+      "response_detected": true
+    },
+    "source": "AUDIOMETER_01",
+    "receivedAtMs": 1786788020050
+  },
+  {
+    "session_id": "sess_ai_conflict",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "epoch_id": "EP-2000-R-35",
+      "ear": "RIGHT",
+      "frequency_hz": 2000,
+      "stimulus_level_db": 35,
+      "classification": "NORMAL_RESPONSE",
+      "confidence": 0.94,
+      "model_version": "2.1.0"
+    },
+    "source": "AI_PRIMARY_ENGINE",
+    "receivedAtMs": 1786788020100
+  },
+  {
+    "session_id": "sess_ai_conflict",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "ai_diagnostic",
+    "data": {
+      "epoch_id": "EP-2000-R-35",
+      "ear": "RIGHT",
+      "frequency_hz": 2000,
+      "stimulus_level_db": 35,
+      "classification": "ELEVATED_THRESHOLD_SUSPECTED",
+      "confidence": 0.72,
+      "model_version": "2.0.0"
+    },
+    "source": "AI_FALLBACK_ENGINE",
+    "receivedAtMs": 1786788020110
+  }
+]

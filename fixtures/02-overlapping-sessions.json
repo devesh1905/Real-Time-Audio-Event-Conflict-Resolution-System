@@ -1,0 +1,28 @@
+[
+  {
+    "session_id": "session_alpha",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:00.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "frequency_hz": 1000,
+      "ear": "LEFT",
+      "level_db": 40
+    },
+    "source": "CLINICAL_BOOTH_01",
+    "receivedAtMs": 1786788010050
+  },
+  {
+    "session_id": "session_beta",
+    "test_type": "PureTone",
+    "timestamp": "2026-08-15T10:00:02.000Z",
+    "event_type": "audio_stimulus",
+    "data": {
+      "frequency_hz": 1000,
+      "ear": "LEFT",
+      "level_db": 40
+    },
+    "source": "CLINICAL_BOOTH_01",
+    "receivedAtMs": 1786788010120
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "session_id": "sess_ai_conflict",
+  "events": [
+    {
+      "session_id": "sess_ai_conflict",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:00.000Z",
+      "event_type": "audio_stimulus",
+      "data": {
+        "frequency_hz": 2000,
+        "ear": "RIGHT",
+        "level_db": 35
+      },
+      "source": "AUDIOMETER_01",
+      "eventId": "d9f5fa04bb471dc1c41fcc9479fbc558b8bc7d56316addfdd48e862d48a3f5a2",
+      "timestampMs": 1786788000000,
+      "receivedAtMs": 1786788020000
+    },
+    {
+      "session_id": "sess_ai_conflict",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:01.000Z",
+      "event_type": "patient_response",
+      "data": {
+        "response_detected": true
+      },
+      "source": "AUDIOMETER_01",
+      "eventId": "e39b2761a03ab8109c04a45d2b62efb413acca8265c2eb45b9da59d999d068cf",
+      "timestampMs": 1786788001000,
+      "receivedAtMs": 1786788020050
+    },
+    {
+      "session_id": "sess_ai_conflict",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:02.000Z",
+      "event_type": "ai_diagnostic",
+      "data": {
+        "epoch_id": "EP-2000-R-35",
+        "ear": "RIGHT",
+        "frequency_hz": 2000,
+        "stimulus_level_db": 35,
+        "classification": "NORMAL_RESPONSE",
+        "confidence": 0.94,
+        "model_version": "2.1.0"
+      },
+      "source": "AI_PRIMARY_ENGINE",
+      "eventId": "57c9437946ff14287e69e0999576ba95d9ea0082effef9ce98a3b8a3d7d6fc09",
+      "timestampMs": 1786788002000,
+      "receivedAtMs": 1786788020100
+    },
+    {
+      "session_id": "sess_ai_conflict",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:02.000Z",
+      "event_type": "ai_diagnostic",
+      "data": {
+        "epoch_id": "EP-2000-R-35",
+        "ear": "RIGHT",
+        "frequency_hz": 2000,
+        "stimulus_level_db": 35,
+        "classification": "ELEVATED_THRESHOLD_SUSPECTED",
+        "confidence": 0.72,
+        "model_version": "2.0.0"
+      },
+      "source": "AI_FALLBACK_ENGINE",
+      "eventId": "56135ea007f153a48f1a81e400d58d1d26a266dee8d69d72dbdba25f6ecddbee",
+      "timestampMs": 1786788002000,
+      "receivedAtMs": 1786788020110
+    }
+  ],
+  "resolved_conflicts": [
+    {
+      "conflictId": "4da5b0ffb98a6f71901ae891e05946e4",
+      "type": "CONFLICTING_AI_DIAGNOSTIC",
+      "sessionId": "sess_ai_conflict",
+      "involvedEventIds": [
+        "56135ea007f153a48f1a81e400d58d1d26a266dee8d69d72dbdba25f6ecddbee",
+        "57c9437946ff14287e69e0999576ba95d9ea0082effef9ce98a3b8a3d7d6fc09"
+      ],
+      "detectedAtMs": 1786788020110,
+      "description": "Contradictory AI diagnostic for epoch 'EP-2000-R-35': Winner 'NORMAL_RESPONSE' (confidence: 0.94, model: 2.1.0) supersedes 'ELEVATED_THRESHOLD_SUSPECTED' (confidence: 0.72, model: 2.0.0)",
+      "resolutionRuleApplied": "RULE-CAID-001",
+      "resolutionOutcome": "RESOLVED_BY_HIGHER_CONFIDENCE_OR_VERSION",
+      "winningEventId": "57c9437946ff14287e69e0999576ba95d9ea0082effef9ce98a3b8a3d7d6fc09"
+    }
+  ],
+  "final_decision": "PureTone - Epoch EP-2000-R-35: NORMAL_RESPONSE (Confidence: 94.0%) [Model 2.1.0]",
+  "audit_timestamp": "PLACEHOLDER",
+  "explainability_extensions": {
+    "engine_version": "2.0.0",
+    "total_events_received": 4,
+    "total_events_normalized": 4,
+    "total_conflicts_detected": 1,
+    "rejected_events": [],
+    "session_start_ms": 1786788000000,
+    "session_end_ms": 1786788002000,
+    "processing_duration_ms": 2000,
+    "summary_of_resolutions": [
+      {
+        "conflict_id": "4da5b0ffb98a6f71901ae891e05946e4",
+        "conflict_type": "CONFLICTING_AI_DIAGNOSTIC",
+        "rule_applied": "RULE-CAID-001",
+        "outcome_summary": "RESOLVED_BY_HIGHER_CONFIDENCE_OR_VERSION"
+      }
+    ]
+  }
+}

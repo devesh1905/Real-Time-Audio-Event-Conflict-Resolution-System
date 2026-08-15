@@ -1,0 +1,56 @@
+{
+  "session_id": "session_alpha",
+  "events": [
+    {
+      "session_id": "session_alpha",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:00.000Z",
+      "event_type": "audio_stimulus",
+      "data": {
+        "frequency_hz": 1000,
+        "ear": "LEFT",
+        "level_db": 40
+      },
+      "source": "CLINICAL_BOOTH_01",
+      "eventId": "008d49ec734bb00d6831e371278ec4bd2013cc12c07fd48d2553c4d2917eef80",
+      "timestampMs": 1786788000000,
+      "receivedAtMs": 1786788010050
+    }
+  ],
+  "resolved_conflicts": [
+    {
+      "conflictId": "693dee10627c00bf8e6c6048411e3fc2",
+      "type": "OVERLAPPING_SESSION",
+      "sessionId": "session_beta",
+      "involvedEventIds": [
+        "c20c8bceb09cce1fda9e63b5023929ca3569fb0290d42a4d0acc1a0397ade242",
+        "008d49ec734bb00d6831e371278ec4bd2013cc12c07fd48d2553c4d2917eef80"
+      ],
+      "detectedAtMs": 1786788010120,
+      "description": "Channel collision on source 'CLINICAL_BOOTH_01' between active session 'session_alpha' and session 'session_beta' within 30000ms active window",
+      "resolutionRuleApplied": "RULE-OS-001",
+      "resolutionOutcome": "SESSION_session_alpha_PRIORITIZED",
+      "winningEventId": "008d49ec734bb00d6831e371278ec4bd2013cc12c07fd48d2553c4d2917eef80"
+    }
+  ],
+  "final_decision": "No conclusive diagnostic recorded",
+  "audit_timestamp": "PLACEHOLDER",
+  "explainability_extensions": {
+    "engine_version": "2.0.0",
+    "total_events_received": 1,
+    "total_events_normalized": 1,
+    "total_conflicts_detected": 1,
+    "rejected_events": [],
+    "session_start_ms": 1786788000000,
+    "session_end_ms": 1786788000000,
+    "processing_duration_ms": 0,
+    "summary_of_resolutions": [
+      {
+        "conflict_id": "693dee10627c00bf8e6c6048411e3fc2",
+        "conflict_type": "OVERLAPPING_SESSION",
+        "rule_applied": "RULE-OS-001",
+        "outcome_summary": "SESSION_session_alpha_PRIORITIZED"
+      }
+    ]
+  }
+}

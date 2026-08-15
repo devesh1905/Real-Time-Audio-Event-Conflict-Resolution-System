@@ -1,0 +1,63 @@
+{
+  "session_id": "sess_dup_04",
+  "events": [
+    {
+      "session_id": "sess_dup_04",
+      "test_type": "SpeechInNoise",
+      "timestamp": "2026-08-15T10:00:00.000Z",
+      "event_type": "audio_stimulus",
+      "data": {
+        "snr_db": 5,
+        "list_id": "LIST_A"
+      },
+      "source": "SPEECH_STATION_01",
+      "eventId": "c4e2b9492bb820a466d1d115578d7ce2b9fa5966b0a3b33dbcc2c3890d383d05",
+      "timestampMs": 1786788000000,
+      "receivedAtMs": 1786788030000
+    },
+    {
+      "session_id": "sess_dup_04",
+      "test_type": "SpeechInNoise",
+      "timestamp": "2026-08-15T10:00:02.000Z",
+      "event_type": "patient_response",
+      "data": {
+        "words_correct": 4,
+        "words_total": 5
+      },
+      "source": "SPEECH_STATION_01",
+      "eventId": "c1f19635777077c77f6a3e9b5c3431f83037b3f78dd844d3b64f4310c4d9046f",
+      "timestampMs": 1786788002000,
+      "receivedAtMs": 1786788030050
+    },
+    {
+      "session_id": "sess_dup_04",
+      "test_type": "SpeechInNoise",
+      "timestamp": "2026-08-15T10:00:03.000Z",
+      "event_type": "ai_diagnostic",
+      "data": {
+        "epoch_id": "SP-SNR-5",
+        "classification": "NORMAL_SPEECH_RECOGNITION",
+        "confidence": 0.98,
+        "model_version": "2.1.0"
+      },
+      "source": "AI_SPEECH_PRIMARY",
+      "eventId": "c8907a934c87aeab22e7150047c22664d3f1976384fedf7dbdc86b9c4ea276cd",
+      "timestampMs": 1786788003000,
+      "receivedAtMs": 1786788030100
+    }
+  ],
+  "resolved_conflicts": [],
+  "final_decision": "SpeechInNoise - Epoch SP-SNR-5: NORMAL_SPEECH_RECOGNITION (Confidence: 98.0%) [Model 2.1.0]",
+  "audit_timestamp": "PLACEHOLDER",
+  "explainability_extensions": {
+    "engine_version": "2.0.0",
+    "total_events_received": 3,
+    "total_events_normalized": 3,
+    "total_conflicts_detected": 0,
+    "rejected_events": [],
+    "session_start_ms": 1786788000000,
+    "session_end_ms": 1786788003000,
+    "processing_duration_ms": 3000,
+    "summary_of_resolutions": []
+  }
+}

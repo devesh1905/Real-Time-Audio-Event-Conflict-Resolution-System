@@ -1,0 +1,146 @@
+{
+  "session_id": "session_main",
+  "events": [
+    {
+      "session_id": "session_main",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:00.000Z",
+      "event_type": "audio_stimulus",
+      "data": {
+        "frequency_hz": 1000,
+        "ear": "RIGHT",
+        "level_db": 30
+      },
+      "source": "CLINIC_BOOTH_01",
+      "eventId": "be1d81b1ff40ad1fd3ccbb4c7a44a29fb53ae0520693cf06d3dea081431f3e21",
+      "timestampMs": 1786788000000,
+      "receivedAtMs": 1786788000100
+    },
+    {
+      "session_id": "session_main",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:01.500Z",
+      "event_type": "patient_response",
+      "data": {
+        "response_detected": true,
+        "latency_ms": 290
+      },
+      "source": "CLINIC_BOOTH_01",
+      "eventId": "0884f777299f3488b802e6c60c8da498e70b6600f89c9eddf737dc52fe604560",
+      "timestampMs": 1786788001500,
+      "receivedAtMs": 1786788000300
+    },
+    {
+      "session_id": "session_main",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:03.000Z",
+      "event_type": "ai_diagnostic",
+      "data": {
+        "epoch_id": "EP-1000-R-30",
+        "ear": "RIGHT",
+        "frequency_hz": 1000,
+        "classification": "NORMAL_HEARING",
+        "confidence": 0.97,
+        "model_version": "2.1.0"
+      },
+      "source": "AI_PRIMARY_ENGINE",
+      "eventId": "17382c9f6034f2d882ca093189556604755bd6b6339c03fd884a287cb5d3d27f",
+      "timestampMs": 1786788003000,
+      "receivedAtMs": 1786788000200
+    },
+    {
+      "session_id": "session_main",
+      "test_type": "PureTone",
+      "timestamp": "2026-08-15T10:00:03.000Z",
+      "event_type": "ai_diagnostic",
+      "data": {
+        "epoch_id": "EP-1000-R-30",
+        "ear": "RIGHT",
+        "frequency_hz": 1000,
+        "classification": "MILD_CONDUCTIVE_LOSS",
+        "confidence": 0.68,
+        "model_version": "2.0.0"
+      },
+      "source": "AI_FALLBACK_ENGINE",
+      "eventId": "d4a7e92313cbafc84642923b284f2e50d4d4a866f9e60c9391ab31a94b0c0169",
+      "timestampMs": 1786788003000,
+      "receivedAtMs": 1786788000210
+    }
+  ],
+  "resolved_conflicts": [
+    {
+      "conflictId": "bf0bb6108091a04fa6b9c81de36c5f9a",
+      "type": "OUT_OF_ORDER",
+      "sessionId": "session_main",
+      "involvedEventIds": [
+        "0884f777299f3488b802e6c60c8da498e70b6600f89c9eddf737dc52fe604560",
+        "17382c9f6034f2d882ca093189556604755bd6b6339c03fd884a287cb5d3d27f"
+      ],
+      "detectedAtMs": 1786788000300,
+      "description": "Late-arriving event '0884f777299f3488b802e6c60c8da498e70b6600f89c9eddf737dc52fe604560' (patient_response at 2026-08-15T10:00:01.500Z) arrived after watermark event '17382c9f6034f2d882ca093189556604755bd6b6339c03fd884a287cb5d3d27f' (ai_diagnostic at 2026-08-15T10:00:03.000Z)",
+      "resolutionRuleApplied": "RULE-OOO-001",
+      "resolutionOutcome": "ACCEPTED_LATE_ARRIVING_EVENT",
+      "winningEventId": "0884f777299f3488b802e6c60c8da498e70b6600f89c9eddf737dc52fe604560"
+    },
+    {
+      "conflictId": "637c821bc03fcc2b73e4192e85c67045",
+      "type": "OVERLAPPING_SESSION",
+      "sessionId": "session_concurrent",
+      "involvedEventIds": [
+        "829ead3f5eaf901fc0e234b93a86e2a29472c89c06830a8d432627dfb278ca11",
+        "be1d81b1ff40ad1fd3ccbb4c7a44a29fb53ae0520693cf06d3dea081431f3e21"
+      ],
+      "detectedAtMs": 1786788000400,
+      "description": "Channel collision on source 'CLINIC_BOOTH_01' between active session 'session_main' and session 'session_concurrent' within 30000ms active window",
+      "resolutionRuleApplied": "RULE-OS-001",
+      "resolutionOutcome": "SESSION_session_main_PRIORITIZED",
+      "winningEventId": "be1d81b1ff40ad1fd3ccbb4c7a44a29fb53ae0520693cf06d3dea081431f3e21"
+    },
+    {
+      "conflictId": "28d37ed9ee41ce86faf2347a81bbb90d",
+      "type": "CONFLICTING_AI_DIAGNOSTIC",
+      "sessionId": "session_main",
+      "involvedEventIds": [
+        "d4a7e92313cbafc84642923b284f2e50d4d4a866f9e60c9391ab31a94b0c0169",
+        "17382c9f6034f2d882ca093189556604755bd6b6339c03fd884a287cb5d3d27f"
+      ],
+      "detectedAtMs": 1786788000210,
+      "description": "Contradictory AI diagnostic for epoch 'EP-1000-R-30': Winner 'NORMAL_HEARING' (confidence: 0.97, model: 2.1.0) supersedes 'MILD_CONDUCTIVE_LOSS' (confidence: 0.68, model: 2.0.0)",
+      "resolutionRuleApplied": "RULE-CAID-001",
+      "resolutionOutcome": "RESOLVED_BY_HIGHER_CONFIDENCE_OR_VERSION",
+      "winningEventId": "17382c9f6034f2d882ca093189556604755bd6b6339c03fd884a287cb5d3d27f"
+    }
+  ],
+  "final_decision": "PureTone - Epoch EP-1000-R-30: NORMAL_HEARING (Confidence: 97.0%) [Model 2.1.0]",
+  "audit_timestamp": "PLACEHOLDER",
+  "explainability_extensions": {
+    "engine_version": "2.0.0",
+    "total_events_received": 4,
+    "total_events_normalized": 4,
+    "total_conflicts_detected": 3,
+    "rejected_events": [],
+    "session_start_ms": 1786788000000,
+    "session_end_ms": 1786788003000,
+    "processing_duration_ms": 3000,
+    "summary_of_resolutions": [
+      {
+        "conflict_id": "bf0bb6108091a04fa6b9c81de36c5f9a",
+        "conflict_type": "OUT_OF_ORDER",
+        "rule_applied": "RULE-OOO-001",
+        "outcome_summary": "ACCEPTED_LATE_ARRIVING_EVENT"
+      },
+      {
+        "conflict_id": "637c821bc03fcc2b73e4192e85c67045",
+        "conflict_type": "OVERLAPPING_SESSION",
+        "rule_applied": "RULE-OS-001",
+        "outcome_summary": "SESSION_session_main_PRIORITIZED"
+      },
+      {
+        "conflict_id": "28d37ed9ee41ce86faf2347a81bbb90d",
+        "conflict_type": "CONFLICTING_AI_DIAGNOSTIC",
+        "rule_applied": "RULE-CAID-001",
+        "outcome_summary": "RESOLVED_BY_HIGHER_CONFIDENCE_OR_VERSION"
+      }
+    ]
+  }
+}

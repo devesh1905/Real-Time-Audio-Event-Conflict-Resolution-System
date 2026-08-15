@@ -1,0 +1,35 @@
+{
+  "name": "audio-event-conflict-resolution",
+  "version": "0.1.0",
+  "description": "Real-Time Audio Event Conflict Resolution System for Clinical Audiology Workflows",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "audiology",
+    "conflict-resolution",
+    "real-time-events",
+    "clinical-audit"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.11.0",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
